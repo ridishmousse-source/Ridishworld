@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon site personnel</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body, html {
+            height: 100%;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 30px;
+            background-color: #d9eaf7;
+            color: #003366;
+        }
+        header img {
+            height: 80px;
+            border-radius: 8px;
+        }
+        .titre-container {
+            text-align: center;
+            flex-grow: 1;
+        }
+        .titre-container h1 {
+            font-size: 28px;
+        }
+        .titre-container h2 a {
+            text-decoration: none;
+            color: #003366;
+        }
+        .titre-container h2 a:hover {
+            text-decoration: underline;
+        }
+
+        /* Layout contenu + menu */
+        .container {
+            display: flex;
+            height: calc(100% - 120px); /* moins la hauteur du header */
+        }
+        iframe {
+            border: none;
+        }
+        .contenu {
+            flex: 3;
+            height: 100%;
+        }
+        .menu {
+            flex: 1;
+            height: 100%;
+            border-left: 2px solid #ccc;
+        }
+
+        /* Menu style */
+        .menu ul {
+            list-style: none;
+            padding: 20px;
+        }
+        .menu ul li {
+            margin-bottom: 15px;
+        }
+        .menu ul li a {
+            text-decoration: none;
+            color: #003366;
+            font-weight: bold;
+        }
+        .menu ul li a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="https://enseignementsuperieur.gouv.bj/" target="_blank">
+            <img src="ministere.png" alt="Ministère">
+        </a>
+
+        <div class="titre-container">
+            <h1>Bienvenue dans mon site web</h1>
+            <h2><a href="#ancre">MOUSSE Ridollah</a></h2>
+        </div>
+
+        <a href="https://pigier-benin.com/" target="_blank">
+            <img src="pigier-logo.png.jpg" alt="Pigier">
+        </a>
+    </header>
+
+    <!-- Contenu et menu -->
+    <div class="container">
+        <iframe src="page1.html" class="contenu" name="zone_contenu"></iframe>
+
+        <iframe src="menu.html" class="menu" name="zone_menu"></iframe>
+    </div>
+
+</body>
+</html>
